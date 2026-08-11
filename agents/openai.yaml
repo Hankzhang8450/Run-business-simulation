@@ -1,0 +1,4 @@
+interface:
+  display_name: "商业推演"
+  short_description: "运行年度商业推演，隔离角色决策并完成引擎结算与可信度审计"
+  default_prompt: "使用 $run-business-simulation 创建或推进一轮可复现、可审计的商业推演。"
